@@ -62,10 +62,10 @@ test("uses canonical repository names after redirects and preserves static conte
   assert.equal(requestedRepos[0], "stage");
   assert.ok(output.includes("<!-- CURRENT-PROJECTS:START -->\n- **[renamed-stage](https://github.com/flexdinesh/renamed-stage)** | Latest description\n"));
   assert.ok(requestedRepos.includes("zero"));
+  assert.ok(!requestedRepos.includes("diffx"));
   assert.ok(!requestedRepos.includes("servef"));
   assert.ok(output.startsWith("# Static intro\n"));
   assert.ok(output.endsWith("\nStatic footer"));
-  assert.ok(output.includes("- **[renamed-diffx](https://github.com/flexdinesh/renamed-diffx)** | Latest description"));
   assert.ok(output.includes("- **[renamed-zero](https://github.com/flexdinesh/renamed-zero)**\n"));
   assert.ok(output.includes("- **[renamed-blogster](https://github.com/flexdinesh/renamed-blogster)** | 42 stars | Latest description"));
   assert.ok(output.includes("- [Latest post](https://example.com/post)"));
