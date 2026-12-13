@@ -6,7 +6,6 @@ const CURRENT_REPOS = [
   "zero",
   "gitsy",
   "tokeninsights",
-  "tool-logger",
   "portforward",
   "tools-wiki",
   "agent-skills",
