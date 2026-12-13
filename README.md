@@ -11,7 +11,6 @@ These are the tools I built for myself and use them on an everyday basis.
 - **[zero](https://github.com/flexdinesh/zero)** | The code viewer for the agentic era.
 - **[gitsy](https://github.com/flexdinesh/gitsy)** | Manage all the git repos in your machine using a single CLI. fetch in batch, delete worktrees easily, etc.
 - **[tokeninsights](https://github.com/flexdinesh/tokeninsights)** | Token usage dashboard for your coding agents
-- **[tool-logger](https://github.com/flexdinesh/tool-logger)** | Log codex/opencode tool calls and view them in a web dashboard
 - **[portforward](https://github.com/flexdinesh/portforward)** | A tiny cli to manage ssh local port forwarding
 - **[tools-wiki](https://github.com/flexdinesh/tools-wiki)** | cheatsheets for developer tools
 - **[agent-skills](https://github.com/flexdinesh/agent-skills)** | collection of personal and vendored skills that i use everyday
