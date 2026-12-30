@@ -3,6 +3,7 @@ const path = require("path");
 
 const CURRENT_REPOS = [
   "stage",
+  "arto",
   "zero",
   "gitsy",
   "tokeninsights",

@@ -8,6 +8,7 @@ These are the tools I built for myself and use them on an everyday basis.
 
 <!-- CURRENT-PROJECTS:START -->
 - **[stage](https://github.com/flexdinesh/stage)** | An excellent task manager for your harnesses
+- **[arto](https://github.com/flexdinesh/arto)** | One artifact library for all your agents.
 - **[zero](https://github.com/flexdinesh/zero)** | The code viewer for the agentic era.
 - **[gitsy](https://github.com/flexdinesh/gitsy)** | Manage all the git repos in your machine using a single CLI. fetch in batch, delete worktrees easily, etc.
 - **[tokeninsights](https://github.com/flexdinesh/tokeninsights)** | Token usage dashboard for your coding agents
