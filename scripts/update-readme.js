@@ -3,6 +3,7 @@ const path = require("path");
 
 const CURRENT_REPOS = [
   "stage",
+  "arto",
   "zero",
   "gitsy",
   "tokeninsights",
@@ -22,6 +23,18 @@ const PAST_REPOS = [
 
 const BLOG_FEED_URL = "https://dineshpandiyan.com/blog/feed.xml";
 const README_PATH = path.join(__dirname, "..", "README.md");
+
+const DESCRIPTION_LINKS = {
+  "models.dev": "https://models.dev",
+};
+
+function formatDescription(desc) {
+  let formatted = desc;
+  for (const [text, url] of Object.entries(DESCRIPTION_LINKS)) {
+    formatted = formatted.replaceAll(text, `[${text}](${url})`);
+  }
+  return formatted.endsWith(".") ? formatted : `${formatted}.`;
+}
 
 async function fetchJSON(url) {
   const headers = {};
@@ -67,7 +80,7 @@ async function buildRepoList(repos, includeStars = true) {
       const url = data.html_url;
       const starsText = includeStars ? ` | ${stars} stars` : "";
       if (desc) {
-        lines.push(`- **[${data.name}](${url})**${starsText} | ${desc}`);
+        lines.push(`- **[${data.name}](${url})**${starsText} | ${formatDescription(desc)}`);
       } else {
         lines.push(`- **[${data.name}](${url})**${starsText}`);
       }
