@@ -68,7 +68,8 @@ async function buildRepoList(repos, includeStars = true) {
       const url = data.html_url;
       const starsText = includeStars ? ` | ${stars} stars` : "";
       if (desc) {
-        lines.push(`- **[${data.name}](${url})**${starsText} | ${desc}`);
+        const normalizedDesc = desc.endsWith(".") ? desc : `${desc}.`;
+        lines.push(`- **[${data.name}](${url})**${starsText} | ${normalizedDesc}`);
       } else {
         lines.push(`- **[${data.name}](${url})**${starsText}`);
       }
