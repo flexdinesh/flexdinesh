@@ -15,7 +15,7 @@ These are the tools I built for myself and use them on an everyday basis.
 - **[portforward](https://github.com/flexdinesh/portforward)** | A tiny cli to manage ssh local port forwarding.
 - **[tools-wiki](https://github.com/flexdinesh/tools-wiki)** | cheatsheets for developer tools.
 - **[agent-skills](https://github.com/flexdinesh/agent-skills)** | collection of personal and vendored skills that i use everyday.
-- **[models.dev-rss](https://github.com/flexdinesh/models.dev-rss)** | rss feed of models.dev.
+- **[models.dev-rss](https://github.com/flexdinesh/models.dev-rss)** | rss feed of [models.dev](https://models.dev).
 <!-- CURRENT-PROJECTS:END -->
 
 ## Past Popular Projects
